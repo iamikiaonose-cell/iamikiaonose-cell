@@ -1,16 +1,32 @@
-## Hi there 👋
+# Ezekiel Oga
+**Data Analytics | Business Intelligence | Hospitality & Operations**
 
-<!--
-**iamikiaonose-cell/iamikiaonose-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I combine a hospitality and operations background with SQL, Python and Power BI to turn data into clear business decisions. My independent portfolio focuses on revenue performance, customer retention, forecasting and impact reporting.
 
-Here are some ideas to get you started:
+[Explore my retail analytics dashboard](https://iamikiaonose-cell.github.io/intelligent-retail-analytics/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+| Project | Business question & approach | Explore |
+| --- | --- | --- |
+| Hotel Revenue & Occupancy Analytics | How can hotels evaluate occupancy, pricing and room revenue? Synthetic daily data, ADR, RevPAR, forecasting and discount scenarios. | [Repository](https://github.com/iamikiaonose-cell/hotel-revenue-analytics) · [Dashboard](https://iamikiaonose-cell.github.io/hotel-revenue-analytics/hotel_dashboard.html) |
+| Intelligent Retail Analytics | How can retailers monitor performance and identify opportunities? SQL/SQLite, ETL, forecasting, segmentation and anomaly detection on simulated data. | [Repository](https://github.com/iamikiaonose-cell/intelligent-retail-analytics) · [Dashboard](https://iamikiaonose-cell.github.io/intelligent-retail-analytics/) |
+| Customer Retention Analytics | How can subscription businesses prioritize customers at risk of churn? Classification and retention analysis on synthetic data. | [Repository](https://github.com/iamikiaonose-cell/customer-retention-analytics) · [Dashboard](https://iamikiaonose-cell.github.io/customer-retention-analytics/churn_dashboard.html) |
+| Food Bank Impact & Distribution | How can nonprofit teams monitor impact and plan distribution? SQL/SQLite analysis of public reporting, data quality checks and illustrative allocation scenarios. | [Repository](https://github.com/iamikiaonose-cell/food-bank-impact-analytics) |
+
+## Technical toolkit
+
+- **SQL & SQLite:** aggregations, data validation, KPI definitions and reporting
+- **Python:** data analysis, forecasting, classification and reporting
+- **Power BI:** Power Query, DAX, KPI cards, date slicers and scenario analysis
+- **Business analysis:** hospitality revenue metrics, operational reporting and decision support
+
+## Currently working on
+
+Building a Power BI hotel revenue decision report, including the room-night uplift needed for a 10% rate discount to break even on room revenue.
+
+## Opportunities
+
+Open to data analyst, business intelligence analyst and operations analyst opportunities. I value reproducible analysis, transparent assumptions and actionable recommendations.
+
+*Portfolio projects are independent demonstrations; synthetic and illustrative data are identified where applicable.*
