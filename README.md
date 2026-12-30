@@ -15,6 +15,7 @@ I combine a hospitality and operations background with SQL, Python and Power BI 
 | Intelligent Retail Analytics | How can retailers monitor performance and identify opportunities? SQL/SQLite, ETL, forecasting, segmentation and anomaly detection on simulated data. | [Repository](https://github.com/iamikiaonose-cell/intelligent-retail-analytics) · [Dashboard](https://iamikiaonose-cell.github.io/intelligent-retail-analytics/) |
 | Customer Retention Analytics | How can subscription businesses prioritize customers at risk of churn? Classification and retention analysis on synthetic data. | [Repository](https://github.com/iamikiaonose-cell/customer-retention-analytics) · [Dashboard](https://iamikiaonose-cell.github.io/customer-retention-analytics/churn_dashboard.html) |
 | Food Bank Impact & Distribution | How can nonprofit teams monitor impact and plan distribution? SQL/SQLite analysis of public reporting, data quality checks and illustrative allocation scenarios. | [Repository](https://github.com/iamikiaonose-cell/food-bank-impact-analytics) · [Dashboard](https://iamikiaonose-cell.github.io/food-bank-impact-analytics/) |
+| NSPPD Ministry Digital Engagement | Analyzed 48 YouTube uploads in SQLite and Excel. NSPPD prayer accounted for 79% of the sample’s 33.5 million cumulative views. | [Repository](https://github.com/iamikiaonose-cell/nsppd-ministry-analytics) · [Dashboard preview (PDF)](https://github.com/iamikiaonose-cell/nsppd-ministry-analytics/blob/main/NSPPD_Dashboard_Preview.pdf) |
 
 ## Technical toolkit
 
@@ -23,13 +24,8 @@ I combine a hospitality and operations background with SQL, Python and Power BI 
 - **Power BI:** Power Query, DAX, KPI cards, date slicers and scenario analysis
 - **Business analysis:** hospitality revenue metrics, operational reporting and decision support
 
-## Currently working on
-
-Building a Power BI hotel revenue decision report, including the room-night uplift needed for a 10% rate discount to break even on room revenue.
-
 ## Opportunities
 
 Open to data analyst, business intelligence analyst and operations analyst opportunities. I value reproducible analysis, transparent assumptions and actionable recommendations.
 
 *Portfolio projects are independent demonstrations; synthetic and illustrative data are identified where applicable.*
-
